@@ -420,6 +420,7 @@ Awesome Mac
 
 * [Adar](https://adargit.com/) - 可浏览提交历史并审阅多个工作树中更改的 Git 客户端。 [![][OSS]](https://github.com/mikelgarciaurbina/adar) ![][FREE]
 * [Branchline](https://vladboyarinov1.github.io/branchline/) - 用于审阅文件差异和预览待推送提交的原生 Git 客户端。 [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
+* [Commit Trail](https://committrail.app/zh.html?ref=awesome_mac) - 面向 AI 并行开发时代的原生 SwiftUI Git 仓库与 Worktree 指挥台，支持多仓分组、提交图与词级 Diff、内置终端恢复 AI 会话以及一键安全清理。 ![][NAT]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - Mac 上最佳的 SVN 管理工具。
 * [Fork](https://git-fork.com/) - 一个快速友好的 Git 客户端。
 * [GeeTree](https://geetree.app/) - 为超大仓库设计的专业 Git 客户端，使用 Rust 编写，纯 GPU 渲染。 ![][FREE]
